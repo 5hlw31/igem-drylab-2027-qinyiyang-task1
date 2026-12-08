@@ -1,0 +1,48 @@
+{"seed": 2027, "vina_score_kcal_mol": -12.19, "rmsd_A": 0.35250070921914484, "success_below_2A": true, "pose_count": 8, "elapsed_seconds": null, "results_path": "docking/results.json"}
+Running fixed seed 2028
+{
+  "rank": 1,
+  "vina_score_kcal_mol": -12.179,
+  "name_mapped_rmsd_A": 0.3799983082669111,
+  "symmetry_corrected_rmsd_A": 0.37999830826691117
+}
+No fitting; graph mappings: 4 Open Babel crosscheck passed
+{"seed": 2028, "vina_score_kcal_mol": -12.179, "rmsd_A": 0.37999830826691117, "success_below_2A": true, "pose_count": 9, "elapsed_seconds": 21.534139583993237, "results_path": "robustness/seed_2028/results.json"}
+Running fixed seed 2029
+{
+  "rank": 1,
+  "vina_score_kcal_mol": -12.187,
+  "name_mapped_rmsd_A": 0.3647205388082376,
+  "symmetry_corrected_rmsd_A": 0.3647205388082376
+}
+No fitting; graph mappings: 4 Open Babel crosscheck passed
+{"seed": 2029, "vina_score_kcal_mol": -12.187, "rmsd_A": 0.3647205388082376, "success_below_2A": true, "pose_count": 9, "elapsed_seconds": 22.43512408300012, "results_path": "robustness/seed_2029/results.json"}
+Running fixed seed 2030
+{
+  "rank": 1,
+  "vina_score_kcal_mol": -12.2,
+  "name_mapped_rmsd_A": 0.34821642490185367,
+  "symmetry_corrected_rmsd_A": 0.34821642490185367
+}
+No fitting; graph mappings: 4 Open Babel crosscheck passed
+{"seed": 2030, "vina_score_kcal_mol": -12.2, "rmsd_A": 0.34821642490185367, "success_below_2A": true, "pose_count": 9, "elapsed_seconds": 22.46455837499525, "results_path": "robustness/seed_2030/results.json"}
+Running fixed seed 2031
+{
+  "rank": 1,
+  "vina_score_kcal_mol": -12.189,
+  "name_mapped_rmsd_A": 0.3818343881841966,
+  "symmetry_corrected_rmsd_A": 0.3818343881841966
+}
+No fitting; graph mappings: 4 Open Babel crosscheck passed
+{"seed": 2031, "vina_score_kcal_mol": -12.189, "rmsd_A": 0.3818343881841966, "success_below_2A": true, "pose_count": 7, "elapsed_seconds": 23.07819491699047, "results_path": "robustness/seed_2031/results.json"}
+{
+  "n": 5,
+  "successes": 5,
+  "rmsd_mean_A": 0.36545407387606876,
+  "rmsd_median_A": 0.3647205388082376,
+  "rmsd_sample_sd_A": 0.015372977286769013,
+  "rmsd_min_A": 0.34821642490185367,
+  "rmsd_max_A": 0.3818343881841966,
+  "score_min_kcal_mol": -12.2,
+  "score_max_kcal_mol": -12.179
+}

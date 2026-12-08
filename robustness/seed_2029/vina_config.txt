@@ -1,0 +1,14 @@
+receptor = robustness/seed_2029/receptor.pdbqt
+ligand = robustness/seed_2029/ligand.pdbqt
+out = robustness/seed_2029/poses.pdbqt
+center_x = -14.108464
+center_y = -43.832714
+center_z = 27.669929
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 32
+num_modes = 9
+energy_range = 3
+seed = 2029
+cpu = 2

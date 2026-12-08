@@ -1,0 +1,76 @@
+{
+  "pinned_library": "3Dmol.js 3.0.0",
+  "html_controls_exist": true,
+  "javascript_syntax_valid": true,
+  "parser_and_selection_checked": true,
+  "pose_checks": [
+    {
+      "rank": 1,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 234,
+      "embedded_rmsd_A": 0.3525007092191448
+    },
+    {
+      "rank": 2,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 246,
+      "embedded_rmsd_A": 8.887447516421286
+    },
+    {
+      "rank": 3,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 234,
+      "embedded_rmsd_A": 2.3294874512892925
+    },
+    {
+      "rank": 4,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 232,
+      "embedded_rmsd_A": 1.8145419925857718
+    },
+    {
+      "rank": 5,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 241,
+      "embedded_rmsd_A": 9.715252540648207
+    },
+    {
+      "rank": 6,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 211,
+      "embedded_rmsd_A": 10.299224809594723
+    },
+    {
+      "rank": 7,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 183,
+      "embedded_rmsd_A": 4.569062911895298
+    },
+    {
+      "rank": 8,
+      "heavy_atoms": 28,
+      "bonds": 31,
+      "overlay_atoms": 56,
+      "pocket_atoms": 200,
+      "embedded_rmsd_A": 3.975737662910584
+    }
+  ],
+  "repeat_statistics_checked": true,
+  "embedded_figures": 4,
+  "browser_or_webgl_started": false,
+  "scope": "Data parsing, molecular graphs, selection logic, embedded values and JavaScript syntax only. This does not verify WebGL rendering or browser interactions."
+}

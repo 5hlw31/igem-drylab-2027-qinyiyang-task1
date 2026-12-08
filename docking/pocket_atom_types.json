@@ -1,0 +1,82 @@
+[
+  {
+    "residue": "TRP86",
+    "heavy_atom_types": {
+      "N": 2,
+      "C": 3,
+      "OA": 1,
+      "A": 8
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.41349864508542
+  },
+  {
+    "residue": "TYR124",
+    "heavy_atom_types": {
+      "N": 1,
+      "C": 3,
+      "OA": 2,
+      "A": 6
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.2858371840369704
+  },
+  {
+    "residue": "SER203",
+    "heavy_atom_types": {
+      "N": 1,
+      "C": 3,
+      "OA": 2
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.8900926724179734
+  },
+  {
+    "residue": "TRP286",
+    "heavy_atom_types": {
+      "N": 2,
+      "C": 3,
+      "OA": 1,
+      "A": 8
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.5494130500689813
+  },
+  {
+    "residue": "PHE295",
+    "heavy_atom_types": {
+      "N": 1,
+      "C": 3,
+      "OA": 1,
+      "A": 6
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 2.9358864078843374
+  },
+  {
+    "residue": "TYR337",
+    "heavy_atom_types": {
+      "N": 1,
+      "C": 3,
+      "OA": 2,
+      "A": 6
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.24670509901962
+  },
+  {
+    "residue": "PHE338",
+    "heavy_atom_types": {
+      "N": 1,
+      "C": 3,
+      "OA": 1,
+      "A": 6
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.54275175534499
+  },
+  {
+    "residue": "HIS447",
+    "heavy_atom_types": {
+      "N": 2,
+      "C": 3,
+      "OA": 1,
+      "A": 3,
+      "NA": 1
+    },
+    "minimum_heavy_atom_distance_to_crystal_A": 3.6564567548379387
+  }
+]

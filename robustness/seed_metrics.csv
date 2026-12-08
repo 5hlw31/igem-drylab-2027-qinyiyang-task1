@@ -1,0 +1,6 @@
+seed,vina_score_kcal_mol,rmsd_A,success_below_2A,pose_count,elapsed_seconds,results_path
+2027,-12.19,0.35250070921914484,True,8,,docking/results.json
+2028,-12.179,0.37999830826691117,True,9,21.534139583993237,robustness/seed_2028/results.json
+2029,-12.187,0.3647205388082376,True,9,22.43512408300012,robustness/seed_2029/results.json
+2030,-12.2,0.34821642490185367,True,9,22.46455837499525,robustness/seed_2030/results.json
+2031,-12.189,0.3818343881841966,True,7,23.07819491699047,robustness/seed_2031/results.json

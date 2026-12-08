@@ -1,0 +1,232 @@
+{
+  "system": "4EY7 / chain A / E20 A 604",
+  "protein_heavy_atoms": 4130,
+  "ligand_heavy_atoms": 28,
+  "ligand_formal_charge": 1,
+  "ligand_names": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "N14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "O24",
+    "O25",
+    "C26",
+    "O27",
+    "C28"
+  ],
+  "pdbqt_atom_map": [
+    {
+      "pdbqt_serial": 1,
+      "name": "C10",
+      "sdf_atom_index": 10
+    },
+    {
+      "pdbqt_serial": 2,
+      "name": "C1",
+      "sdf_atom_index": 1
+    },
+    {
+      "pdbqt_serial": 3,
+      "name": "C2",
+      "sdf_atom_index": 2
+    },
+    {
+      "pdbqt_serial": 4,
+      "name": "C3",
+      "sdf_atom_index": 3
+    },
+    {
+      "pdbqt_serial": 5,
+      "name": "C4",
+      "sdf_atom_index": 4
+    },
+    {
+      "pdbqt_serial": 6,
+      "name": "C5",
+      "sdf_atom_index": 5
+    },
+    {
+      "pdbqt_serial": 7,
+      "name": "C6",
+      "sdf_atom_index": 6
+    },
+    {
+      "pdbqt_serial": 8,
+      "name": "C7",
+      "sdf_atom_index": 7
+    },
+    {
+      "pdbqt_serial": 9,
+      "name": "C8",
+      "sdf_atom_index": 8
+    },
+    {
+      "pdbqt_serial": 10,
+      "name": "C9",
+      "sdf_atom_index": 9
+    },
+    {
+      "pdbqt_serial": 11,
+      "name": "O24",
+      "sdf_atom_index": 24
+    },
+    {
+      "pdbqt_serial": 12,
+      "name": "O25",
+      "sdf_atom_index": 25
+    },
+    {
+      "pdbqt_serial": 13,
+      "name": "C26",
+      "sdf_atom_index": 26
+    },
+    {
+      "pdbqt_serial": 14,
+      "name": "O27",
+      "sdf_atom_index": 27
+    },
+    {
+      "pdbqt_serial": 15,
+      "name": "C28",
+      "sdf_atom_index": 28
+    },
+    {
+      "pdbqt_serial": 16,
+      "name": "C11",
+      "sdf_atom_index": 11
+    },
+    {
+      "pdbqt_serial": 17,
+      "name": "C12",
+      "sdf_atom_index": 12
+    },
+    {
+      "pdbqt_serial": 18,
+      "name": "C13",
+      "sdf_atom_index": 13
+    },
+    {
+      "pdbqt_serial": 19,
+      "name": "N14",
+      "sdf_atom_index": 14
+    },
+    {
+      "pdbqt_serial": 20,
+      "name": "C15",
+      "sdf_atom_index": 15
+    },
+    {
+      "pdbqt_serial": 21,
+      "name": "C16",
+      "sdf_atom_index": 16
+    },
+    {
+      "pdbqt_serial": 23,
+      "name": "C17",
+      "sdf_atom_index": 17
+    },
+    {
+      "pdbqt_serial": 24,
+      "name": "C18",
+      "sdf_atom_index": 18
+    },
+    {
+      "pdbqt_serial": 25,
+      "name": "C19",
+      "sdf_atom_index": 19
+    },
+    {
+      "pdbqt_serial": 26,
+      "name": "C20",
+      "sdf_atom_index": 20
+    },
+    {
+      "pdbqt_serial": 27,
+      "name": "C21",
+      "sdf_atom_index": 21
+    },
+    {
+      "pdbqt_serial": 28,
+      "name": "C22",
+      "sdf_atom_index": 22
+    },
+    {
+      "pdbqt_serial": 29,
+      "name": "C23",
+      "sdf_atom_index": 23
+    }
+  ],
+  "sdf_to_pdb_max_coordinate_difference_A": 0.0,
+  "center_A": [
+    -14.108464285714291,
+    -43.83271428571428,
+    27.669928571428574
+  ],
+  "box_size_A": [
+    24,
+    24,
+    24
+  ],
+  "pH_assumption": 7.4,
+  "receptor_aromatic_checks": {
+    "TRP86_aromatic_carbons": 8,
+    "TRP286_aromatic_carbons": 8,
+    "all_aromatic_residues_checked": 70
+  },
+  "removed_counts": {
+    "('B', 'GLU')": 270,
+    "('B', 'ASP')": 184,
+    "('B', 'ALA')": 255,
+    "('B', 'LEU')": 448,
+    "('B', 'VAL')": 364,
+    "('B', 'THR')": 161,
+    "('B', 'ARG')": 418,
+    "('B', 'GLY')": 204,
+    "('B', 'ILE')": 72,
+    "('B', 'LYS')": 63,
+    "('B', 'PRO')": 329,
+    "('B', 'SER')": 180,
+    "('B', 'PHE')": 297,
+    "('B', 'MET')": 56,
+    "('B', 'GLN')": 180,
+    "('B', 'TRP')": 182,
+    "('B', 'CYS')": 36,
+    "('B', 'TYR')": 228,
+    "('B', 'ASN')": 128,
+    "('B', 'HIS')": 120,
+    "('C', 'NAG')": 28,
+    "('C', 'FUC')": 10,
+    "('D', 'NAG')": 28,
+    "('D', 'FUC')": 10,
+    "('A', 'EDO')": 8,
+    "('B', 'NAG')": 14,
+    "('B', 'E20')": 28,
+    "('B', 'EDO')": 4,
+    "('B', 'NO3')": 8,
+    "('A', 'HOH')": 289,
+    "('B', 'HOH')": 263
+  },
+  "source_sha256": {
+    "4EY7.pdb": "6bca2109d7b512a576458c3261e597bb5159e8fb43162c5b6c88df71f9fcdbd2",
+    "4EY7_E20.sdf": "c85a4bede8d80cfff989e7180066715812737608ec538464d33a1e464ad0c770"
+  }
+}

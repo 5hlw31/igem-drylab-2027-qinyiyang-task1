@@ -1,0 +1,13 @@
+{
+  "access_date": "2026-11-30",
+  "sources": [
+    {
+      "file": "prep/raw/4EY7.pdb",
+      "url": "https://files.rcsb.org/download/4EY7.pdb"
+    },
+    {
+      "file": "prep/raw/4EY7_E20.sdf",
+      "url": "https://models.rcsb.org/v1/4ey7/ligand?auth_asym_id=A&auth_comp_id=E20&encoding=sdf"
+    }
+  ]
+}

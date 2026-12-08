@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05",
+  "version": "upgraded offline explorer",
+  "prior_basic_version_overall_structure_was_visible": true,
+  "current_version_webgl_render_checked": false,
+  "current_version_browser_interactions_checked": false,
+  "data_checks": "See explorer_data_validation.json: pinned-library SDF graphs and atom selections, embedded geometry/statistics, control references and JavaScript syntax.",
+  "remaining_manual_checks": [
+    "candidate and view switching",
+    "residue highlight and label placement",
+    "rotation and camera reset",
+    "surface and opacity",
+    "image enlargement",
+    "SDF/CSV/JSON/PNG downloads"
+  ],
+  "limitation": "Previous automated browser access was blocked by policy. No alternative browser surface was used to bypass it."
+}

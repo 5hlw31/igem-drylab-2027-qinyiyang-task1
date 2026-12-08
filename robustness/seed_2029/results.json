@@ -1,0 +1,201 @@
+{
+  "system": "4EY7 / chain A / E20 A 604",
+  "primary_pose_rank": 1,
+  "primary_metrics": {
+    "rank": 1,
+    "vina_score_kcal_mol": -12.187,
+    "name_mapped_rmsd_A": 0.3647205388082376,
+    "symmetry_corrected_rmsd_A": 0.3647205388082376
+  },
+  "success_below_2A": true,
+  "rmsd_definition": "28 heavy atoms; original receptor coordinate frame; graph-symmetry corrected; no translation, rotation, fitting or minimization",
+  "graph_automorphisms": 4,
+  "best_top_pose_atom_correspondence": [
+    {
+      "reference_atom": "C1",
+      "predicted_atom": "C1"
+    },
+    {
+      "reference_atom": "C2",
+      "predicted_atom": "C2"
+    },
+    {
+      "reference_atom": "C3",
+      "predicted_atom": "C3"
+    },
+    {
+      "reference_atom": "C4",
+      "predicted_atom": "C4"
+    },
+    {
+      "reference_atom": "C5",
+      "predicted_atom": "C5"
+    },
+    {
+      "reference_atom": "C6",
+      "predicted_atom": "C6"
+    },
+    {
+      "reference_atom": "C7",
+      "predicted_atom": "C7"
+    },
+    {
+      "reference_atom": "C8",
+      "predicted_atom": "C8"
+    },
+    {
+      "reference_atom": "C9",
+      "predicted_atom": "C9"
+    },
+    {
+      "reference_atom": "C10",
+      "predicted_atom": "C10"
+    },
+    {
+      "reference_atom": "C11",
+      "predicted_atom": "C11"
+    },
+    {
+      "reference_atom": "C12",
+      "predicted_atom": "C12"
+    },
+    {
+      "reference_atom": "C13",
+      "predicted_atom": "C13"
+    },
+    {
+      "reference_atom": "N14",
+      "predicted_atom": "N14"
+    },
+    {
+      "reference_atom": "C15",
+      "predicted_atom": "C15"
+    },
+    {
+      "reference_atom": "C16",
+      "predicted_atom": "C16"
+    },
+    {
+      "reference_atom": "C17",
+      "predicted_atom": "C17"
+    },
+    {
+      "reference_atom": "C18",
+      "predicted_atom": "C18"
+    },
+    {
+      "reference_atom": "C19",
+      "predicted_atom": "C19"
+    },
+    {
+      "reference_atom": "C20",
+      "predicted_atom": "C20"
+    },
+    {
+      "reference_atom": "C21",
+      "predicted_atom": "C21"
+    },
+    {
+      "reference_atom": "C22",
+      "predicted_atom": "C22"
+    },
+    {
+      "reference_atom": "C23",
+      "predicted_atom": "C23"
+    },
+    {
+      "reference_atom": "O24",
+      "predicted_atom": "O24"
+    },
+    {
+      "reference_atom": "O25",
+      "predicted_atom": "O25"
+    },
+    {
+      "reference_atom": "C26",
+      "predicted_atom": "C26"
+    },
+    {
+      "reference_atom": "O27",
+      "predicted_atom": "O27"
+    },
+    {
+      "reference_atom": "C28",
+      "predicted_atom": "C28"
+    }
+  ],
+  "independent_obrms_crosscheck_A": [
+    0.364721,
+    8.95046,
+    2.3268,
+    2.73457,
+    1.94711,
+    1.92404,
+    2.65427,
+    3.10084,
+    4.4646
+  ],
+  "poses": [
+    {
+      "rank": 1,
+      "vina_score_kcal_mol": -12.187,
+      "name_mapped_rmsd_A": 0.3647205388082376,
+      "symmetry_corrected_rmsd_A": 0.3647205388082376
+    },
+    {
+      "rank": 2,
+      "vina_score_kcal_mol": -11.61,
+      "name_mapped_rmsd_A": 8.950457334684078,
+      "symmetry_corrected_rmsd_A": 8.950457334684078
+    },
+    {
+      "rank": 3,
+      "vina_score_kcal_mol": -11.585,
+      "name_mapped_rmsd_A": 2.4995130239994463,
+      "symmetry_corrected_rmsd_A": 2.326801836365591
+    },
+    {
+      "rank": 4,
+      "vina_score_kcal_mol": -10.711,
+      "name_mapped_rmsd_A": 2.735874181265338,
+      "symmetry_corrected_rmsd_A": 2.734566308001534
+    },
+    {
+      "rank": 5,
+      "vina_score_kcal_mol": -10.693,
+      "name_mapped_rmsd_A": 2.144761158863949,
+      "symmetry_corrected_rmsd_A": 1.9471129177029551
+    },
+    {
+      "rank": 6,
+      "vina_score_kcal_mol": -10.345,
+      "name_mapped_rmsd_A": 1.9553054474575426,
+      "symmetry_corrected_rmsd_A": 1.9240433337115876
+    },
+    {
+      "rank": 7,
+      "vina_score_kcal_mol": -10.335,
+      "name_mapped_rmsd_A": 2.675677384193713,
+      "symmetry_corrected_rmsd_A": 2.6542668142876233
+    },
+    {
+      "rank": 8,
+      "vina_score_kcal_mol": -10.219,
+      "name_mapped_rmsd_A": 3.2072377189279697,
+      "symmetry_corrected_rmsd_A": 3.1008379627817657
+    },
+    {
+      "rank": 9,
+      "vina_score_kcal_mol": -9.705,
+      "name_mapped_rmsd_A": 4.600218865134881,
+      "symmetry_corrected_rmsd_A": 4.464595474396308
+    }
+  ],
+  "artifact_sha256": {
+    "receptor.pdbqt": "4a870013e1eaa93f7edb4ff502e447ec3574b0d31ba26b6cfc965952b0b52398",
+    "ligand.pdbqt": "19e0c673d9e2e6009ed796410e4cd19a9667a61c1bbfbf97642df147b6d9e748",
+    "ligand_crystal.sdf": "04e4b12a18e1928ea815f036be3a95eec4517b2a8999b66de5fa008dbdc51e15",
+    "vina_config.txt": "a456324db23621fbca484e7f0f279f1be06c4853bc8c1c5a4dd0f0ac4a53c205",
+    "poses.pdbqt": "b9a5ab9f7e4dc5cc75ac525380f11a3aad4fd7f3aa1b60d0636143f656377c3c"
+  }
+}

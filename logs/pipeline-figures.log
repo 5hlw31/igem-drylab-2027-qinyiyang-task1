@@ -1,0 +1,30 @@
+ Warning: 'protein' may become a reserved selection keyword in the future
+Rendered /Users/5hlw31/Documents/Codex/2026-11-10/yue/outputs/iGEM-2027申请材料/igem-drylab-2027-qinyiyang-task1/figures/raw/01_overview.png
+ Warning: 'protein' may become a reserved selection keyword in the future
+Rendered /Users/5hlw31/Documents/Codex/2026-11-10/yue/outputs/iGEM-2027申请材料/igem-drylab-2027-qinyiyang-task1/figures/raw/02_overlay.png
+ Warning: 'protein' may become a reserved selection keyword in the future
+Rendered /Users/5hlw31/Documents/Codex/2026-11-10/yue/outputs/iGEM-2027申请材料/igem-drylab-2027-qinyiyang-task1/figures/raw/03_pocket.png
+Composed three figures at 2600 1850
+/Users/5hlw31/Documents/Codex/2026-11-10/yue/outputs/iGEM-2027申请材料/igem-drylab-2027-qinyiyang-task1/preview.html
+{
+  "independent_name_mapped_rmsd_A": 0.3525007092191448,
+  "input_hashes_match": true,
+  "openbabel_rmsd_crosscheck": true,
+  "protein_heavy_atoms": 4130,
+  "ligand_heavy_atoms": 28,
+  "figures_px": {
+    "01_overview.png": [
+      2600,
+      1850
+    ],
+    "02_overlay.png": [
+      2600,
+      1850
+    ],
+    "03_pocket.png": [
+      2600,
+      1850
+    ]
+  },
+  "preview_has_embedded_data": true
+}

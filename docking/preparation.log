@@ -1,0 +1,3 @@
+Protein standard-residue bond orders and initial H atoms: PyMOL PDB reader + h_add; heavy coordinates fixed.
+$ /Users/5hlw31/Documents/Codex/2026-11-10/yue/work/igem-2027/docking-env/bin/obabel /Users/5hlw31/Documents/Codex/2026-11-10/yue/outputs/iGEM-2027申请材料/igem-drylab-2027-qinyiyang-task1/docking/receptor_template_H.mol2 -O /Users/5hlw31/Documents/Codex/2026-11-10/yue/outputs/iGEM-2027申请材料/igem-drylab-2027-qinyiyang-task1/docking/receptor_protonated.mol2 -p 7.4
+1 molecule converted

@@ -1,0 +1,6893 @@
+{
+  "metrics": {
+    "primarySeed": 2027,
+    "proteinResidues": 530,
+    "proteinAtoms": 4130,
+    "ligandHeavyAtoms": 28,
+    "poseCount": 8,
+    "box_A": [
+      24,
+      24,
+      24
+    ],
+    "center_A": [
+      -14.108464285714291,
+      -43.83271428571428,
+      27.669928571428574
+    ],
+    "exhaustiveness": 32
+  },
+  "poses": [
+    {
+      "rank": 1,
+      "score": -12.19,
+      "rmsd": 0.35250070921914484,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 2.821089505846989,
+          "protein_atom": "N",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 3.304386629920904,
+          "protein_atom": "OH",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 8,
+          "position": {
+            "x": -12.304,
+            "y": -49.478,
+            "z": 31.766
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.4254192444137415,
+          "protein_atom": "CD2",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 8,
+          "position": {
+            "x": -11.414,
+            "y": -45.447,
+            "z": 23.922
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 202,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 202",
+          "min_distance_A": 3.4401055216373804,
+          "protein_atom": "OE1",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -4.014,
+            "y": -43.731,
+            "z": 31.319
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 3.452050260352535,
+          "protein_atom": "OH",
+          "ligand_atom": "C9",
+          "pairs_within_4A": 5,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.467709330379353,
+          "protein_atom": "NE1",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 13,
+          "position": {
+            "x": -10.889,
+            "y": -48.407,
+            "z": 34.255
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.5067222587481868,
+          "protein_atom": "CD1",
+          "ligand_atom": "C4",
+          "pairs_within_4A": 14,
+          "position": {
+            "x": -17.801,
+            "y": -45.975,
+            "z": 26.804
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.590205286609668,
+          "protein_atom": "CH2",
+          "ligand_atom": "C4",
+          "pairs_within_4A": 20,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 3.7067152574752753,
+          "protein_atom": "O",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 448,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 448",
+          "min_distance_A": 3.738122657163619,
+          "protein_atom": "CA",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -5.108,
+            "y": -48.415,
+            "z": 31.431
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.754162489823801,
+          "protein_atom": "CA",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -9.143,
+            "y": -39.882,
+            "z": 31.346
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 3.762503554815596,
+          "protein_atom": "OH",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -21.555,
+            "y": -41.812,
+            "z": 30.201
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 3.8188409236311482,
+          "protein_atom": "O",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -7.115,
+            "y": -49.484,
+            "z": 29.866
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 3.8226511742506677,
+          "protein_atom": "C",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -13.657,
+            "y": -42.982,
+            "z": 20.117
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 3.8566468596437495,
+          "protein_atom": "OG",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 289,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 289",
+          "min_distance_A": 4.045728735345465,
+          "protein_atom": "CD1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.383,
+            "y": -36.977,
+            "z": 21.262
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 4.096715025480785,
+          "protein_atom": "CE1",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 4.103334497698184,
+          "protein_atom": "OD2",
+          "ligand_atom": "C12",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.946,
+            "y": -45.737,
+            "z": 31.549
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 4.233502923112257,
+          "protein_atom": "C",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.956,
+            "y": -39.647,
+            "z": 32.367
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 4.411035592692493,
+          "protein_atom": "N",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.78,
+            "y": -40.142,
+            "z": 21.217
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 133,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 133",
+          "min_distance_A": 4.707427853934671,
+          "protein_atom": "OH",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.953,
+            "y": -42.767,
+            "z": 36.107
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 451,
+          "icode": "",
+          "resn": "ILE",
+          "label": "ILE 451",
+          "min_distance_A": 4.944316332922076,
+          "protein_atom": "CD1",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -3.311,
+            "y": -45.835,
+            "z": 34.235
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 5.43655893005861,
+          "protein_atom": "N",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 5.543403827974291,
+          "protein_atom": "OG",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 82,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 82",
+          "min_distance_A": 5.5546574151787285,
+          "protein_atom": "O",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.452,
+            "y": -50.396,
+            "z": 34.43
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 449,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 449",
+          "min_distance_A": 5.976779483969608,
+          "protein_atom": "OH",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -10.453,
+            "y": -51.748,
+            "z": 34.153
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -18.439,
+            "y": -42.047,
+            "z": 23.852
+          },
+          "distance": 0.43275628245006353,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -18.971,
+            "y": -41.958,
+            "z": 25.124
+          },
+          "distance": 0.45230631213813444,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -18.193,
+            "y": -42.269,
+            "z": 26.239
+          },
+          "distance": 0.38497922021844005,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -16.859,
+            "y": -42.679,
+            "z": 26.065
+          },
+          "distance": 0.2769350104266344,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -16.32,
+            "y": -42.782,
+            "z": 24.801
+          },
+          "distance": 0.24486731100741052,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -17.117,
+            "y": -42.461,
+            "z": 23.676
+          },
+          "distance": 0.3375825824890859,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -14.901,
+            "y": -43.227,
+            "z": 24.871
+          },
+          "distance": 0.13921925154230644,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -14.536,
+            "y": -43.435,
+            "z": 26.329
+          },
+          "distance": 0.10538026380684305,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -15.81,
+            "y": -43.074,
+            "z": 27.096
+          },
+          "distance": 0.2137404968647729,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -13.987,
+            "y": -44.831,
+            "z": 26.627
+          },
+          "distance": 0.06695520890863835,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -13.018,
+            "y": -44.844,
+            "z": 27.829
+          },
+          "distance": 0.16155184926208865,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -13.706,
+            "y": -44.96,
+            "z": 29.154
+          },
+          "distance": 0.28668100739323454,
+          "reference_atom": "C12",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -12.781,
+            "y": -45.09,
+            "z": 30.335
+          },
+          "distance": 0.30310724174786957,
+          "reference_atom": "C13",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -11.728,
+            "y": -46.106,
+            "z": 30.185
+          },
+          "distance": 0.06580273550544441,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -11.085,
+            "y": -45.978,
+            "z": 28.874
+          },
+          "distance": 0.38741321608845253,
+          "reference_atom": "C15",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -12.071,
+            "y": -46.028,
+            "z": 27.743
+          },
+          "distance": 0.35891642481224334,
+          "reference_atom": "C16",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -10.965,
+            "y": -46.483,
+            "z": 31.371
+          },
+          "distance": 0.06655073252790407,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -9.713,
+            "y": -45.63,
+            "z": 31.53
+          },
+          "distance": 0.07993747556684112,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -9.802,
+            "y": -44.303,
+            "z": 31.988
+          },
+          "distance": 0.23001739064688426,
+          "reference_atom": "C19",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -8.649,
+            "y": -43.52,
+            "z": 32.13
+          },
+          "distance": 0.23238115241989626,
+          "reference_atom": "C20",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -7.401,
+            "y": -44.065,
+            "z": 31.82
+          },
+          "distance": 0.11436782764396762,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -7.307,
+            "y": -45.393,
+            "z": 31.357
+          },
+          "distance": 0.18585478202080266,
+          "reference_atom": "C22",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -8.454,
+            "y": -46.173,
+            "z": 31.218
+          },
+          "distance": 0.17046700560519196,
+          "reference_atom": "C23",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -14.143,
+            "y": -43.377,
+            "z": 23.888
+          },
+          "distance": 0.15326773959316967,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -19.232,
+            "y": -41.729,
+            "z": 22.772
+          },
+          "distance": 0.5241163992855042,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -19.032,
+            "y": -40.589,
+            "z": 22.038
+          },
+          "distance": 0.9785714077163722,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -20.292,
+            "y": -41.53,
+            "z": 25.294
+          },
+          "distance": 0.559408616308329,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -20.729,
+            "y": -41.198,
+            "z": 26.582
+          },
+          "distance": 0.6010940026318674,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "score": -11.521,
+      "rmsd": 8.887447516421286,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 2.8196733853409364,
+          "protein_atom": "OG",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 10,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 3.212821190169165,
+          "protein_atom": "OH",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 5,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 126,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 126",
+          "min_distance_A": 3.2985836354411298,
+          "protein_atom": "CA",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -9.846,
+            "y": -38.504,
+            "z": 36.17
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.312994717774239,
+          "protein_atom": "CD2",
+          "ligand_atom": "C15",
+          "pairs_within_4A": 14,
+          "position": {
+            "x": -16.228,
+            "y": -47.668,
+            "z": 26.22
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.333934912382061,
+          "protein_atom": "O",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 15,
+          "position": {
+            "x": -12.64,
+            "y": -42.661,
+            "z": 37.113
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.343340844125828,
+          "protein_atom": "CD2",
+          "ligand_atom": "C16",
+          "pairs_within_4A": 11,
+          "position": {
+            "x": -11.414,
+            "y": -45.447,
+            "z": 23.922
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.477280834215145,
+          "protein_atom": "CH2",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 7,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 3.5764201375118145,
+          "protein_atom": "O",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -7.442,
+            "y": -39.397,
+            "z": 33.474
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 87,
+          "icode": "",
+          "resn": "ASN",
+          "label": "ASN 87",
+          "min_distance_A": 3.578529726018779,
+          "protein_atom": "OD1",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -16.924,
+            "y": -43.217,
+            "z": 36.066
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 3.5867835173034903,
+          "protein_atom": "CZ",
+          "ligand_atom": "C8",
+          "pairs_within_4A": 8,
+          "position": {
+            "x": -11.918,
+            "y": -49.705,
+            "z": 30.464
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 3.6773236191556515,
+          "protein_atom": "CE1",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.715081964102544,
+          "protein_atom": "CA",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -9.143,
+            "y": -39.882,
+            "z": 31.346
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 3.789311810870148,
+          "protein_atom": "N",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 3.927557256107161,
+          "protein_atom": "CB",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -17.932,
+            "y": -44.128,
+            "z": 33.032
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 3.995273457474467,
+          "protein_atom": "O",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -17.429,
+            "y": -38.491,
+            "z": 34.518
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 4.0068754659959165,
+          "protein_atom": "CD2",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.871,
+            "y": -45.992,
+            "z": 27.59
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 130,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 130",
+          "min_distance_A": 4.061981536147106,
+          "protein_atom": "CD1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.338,
+            "y": -42.651,
+            "z": 38.725
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 133,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 133",
+          "min_distance_A": 4.361868063112408,
+          "protein_atom": "OH",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.953,
+            "y": -42.767,
+            "z": 36.107
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 71,
+          "icode": "",
+          "resn": "GLN",
+          "label": "GLN 71",
+          "min_distance_A": 4.686119503384436,
+          "protein_atom": "OE1",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.699,
+            "y": -37.937,
+            "z": 36.582
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 4.797109337924246,
+          "protein_atom": "CA",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -15.042,
+            "y": -43.613,
+            "z": 20.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 127,
+          "icode": "",
+          "resn": "ALA",
+          "label": "ALA 127",
+          "min_distance_A": 4.872782572617004,
+          "protein_atom": "N",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.933,
+            "y": -38.328,
+            "z": 38.395
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 4.889604585239997,
+          "protein_atom": "N",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.78,
+            "y": -40.142,
+            "z": 21.217
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 4.933826608222063,
+          "protein_atom": "O",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 73,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 73",
+          "min_distance_A": 4.992653202456585,
+          "protein_atom": "C",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.941,
+            "y": -41.323,
+            "z": 34.41
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 83,
+          "icode": "",
+          "resn": "THR",
+          "label": "THR 83",
+          "min_distance_A": 5.170394472378288,
+          "protein_atom": "O",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -15.403,
+            "y": -47.062,
+            "z": 35.927
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 448,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 448",
+          "min_distance_A": 5.245524949897768,
+          "protein_atom": "CA",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.108,
+            "y": -48.415,
+            "z": 31.431
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 5.407875091013109,
+          "protein_atom": "OG",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 88,
+          "icode": "",
+          "resn": "PRO",
+          "label": "PRO 88",
+          "min_distance_A": 5.4144528809474375,
+          "protein_atom": "CD",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.079,
+            "y": -40.251,
+            "z": 38.7
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 202,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 202",
+          "min_distance_A": 5.4870466555333754,
+          "protein_atom": "OE2",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -3.809,
+            "y": -45.533,
+            "z": 30.073
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 119,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 119",
+          "min_distance_A": 5.600341686004524,
+          "protein_atom": "CD1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.56,
+            "y": -37.158,
+            "z": 35.727
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 5.7261594459113665,
+          "protein_atom": "N",
+          "ligand_atom": "C6",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 82,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 82",
+          "min_distance_A": 5.971025791269033,
+          "protein_atom": "O",
+          "ligand_atom": "C9",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.452,
+            "y": -50.396,
+            "z": 34.43
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -11.565,
+            "y": -42.428,
+            "z": 33.335
+          },
+          "distance": 11.452211751447843,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -12.924,
+            "y": -42.675,
+            "z": 33.301
+          },
+          "distance": 9.851157799974581,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -13.436,
+            "y": -43.709,
+            "z": 32.518
+          },
+          "distance": 7.683963755770848,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -12.561,
+            "y": -44.503,
+            "z": 31.754
+          },
+          "distance": 7.130703191130593,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -11.205,
+            "y": -44.259,
+            "z": 31.77
+          },
+          "distance": 8.620781577096128,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -10.695,
+            "y": -43.21,
+            "z": 32.571
+          },
+          "distance": 10.829970729415662,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -10.489,
+            "y": -45.225,
+            "z": 30.893
+          },
+          "distance": 7.668008476781963,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -11.514,
+            "y": -46.147,
+            "z": 30.258
+          },
+          "distance": 5.5488400589672775,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -12.854,
+            "y": -45.673,
+            "z": 30.826
+          },
+          "distance": 5.225038564450986,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -11.444,
+            "y": -46.179,
+            "z": 28.731
+          },
+          "distance": 3.520770086216937,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -12.516,
+            "y": -45.288,
+            "z": 28.068
+          },
+          "distance": 0.5973893202928867,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -12.01,
+            "y": -43.938,
+            "z": 27.664
+          },
+          "distance": 2.255144784708953,
+          "reference_atom": "C12",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -13.003,
+            "y": -43.091,
+            "z": 26.913
+          },
+          "distance": 3.8618597851294396,
+          "reference_atom": "C13",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -13.671,
+            "y": -43.772,
+            "z": 25.793
+          },
+          "distance": 5.387964457937709,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -14.141,
+            "y": -45.095,
+            "z": 26.214
+          },
+          "distance": 4.159776917095434,
+          "reference_atom": "C15",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -13.044,
+            "y": -45.935,
+            "z": 26.8
+          },
+          "distance": 1.337864716628703,
+          "reference_atom": "C16",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -14.438,
+            "y": -42.957,
+            "z": 24.855
+          },
+          "distance": 8.229697442798246,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -15.878,
+            "y": -42.773,
+            "z": 25.316
+          },
+          "distance": 9.248370342930693,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -16.157,
+            "y": -42.596,
+            "z": 26.682
+          },
+          "distance": 8.636160373684595,
+          "reference_atom": "C19",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -17.473,
+            "y": -42.421,
+            "z": 27.107
+          },
+          "distance": 10.370808791989177,
+          "reference_atom": "C20",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -18.529,
+            "y": -42.431,
+            "z": 26.173
+          },
+          "distance": 12.624194429744817,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -18.258,
+            "y": -42.604,
+            "z": 24.814
+          },
+          "distance": 12.968786566213508,
+          "reference_atom": "C22",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -16.935,
+            "y": -42.778,
+            "z": 24.387
+          },
+          "distance": 11.30002566368767,
+          "reference_atom": "C23",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -9.25,
+            "y": -45.273,
+            "z": 30.733
+          },
+          "distance": 8.649842830942076,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -11.09,
+            "y": -41.402,
+            "z": 34.121
+          },
+          "distance": 13.681189202697258,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -9.949,
+            "y": -41.533,
+            "z": 34.868
+          },
+          "distance": 15.785970638513176,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -13.789,
+            "y": -41.897,
+            "z": 34.078
+          },
+          "distance": 10.490321539400023,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -15.029,
+            "y": -41.532,
+            "z": 33.541
+          },
+          "distance": 8.501902904644345,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "score": -11.49,
+      "rmsd": 2.3294874512892925,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 2.9610606207911396,
+          "protein_atom": "OH",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 7,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.257109915246953,
+          "protein_atom": "CE2",
+          "ligand_atom": "C11",
+          "pairs_within_4A": 6,
+          "position": {
+            "x": -10.542,
+            "y": -44.773,
+            "z": 24.761
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 3.3453424338922337,
+          "protein_atom": "O",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.444765594347458,
+          "protein_atom": "CD1",
+          "ligand_atom": "C7",
+          "pairs_within_4A": 19,
+          "position": {
+            "x": -17.801,
+            "y": -45.975,
+            "z": 26.804
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.4887364474835247,
+          "protein_atom": "CH2",
+          "ligand_atom": "C6",
+          "pairs_within_4A": 13,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 202,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 202",
+          "min_distance_A": 3.49382798660724,
+          "protein_atom": "OE1",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -4.014,
+            "y": -43.731,
+            "z": 31.319
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.5838456998034958,
+          "protein_atom": "CE3",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 13,
+          "position": {
+            "x": -8.888,
+            "y": -45.73,
+            "z": 35.466
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 3.5974748088068664,
+          "protein_atom": "CE1",
+          "ligand_atom": "C10",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 3.828492131374964,
+          "protein_atom": "OH",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -12.304,
+            "y": -49.478,
+            "z": 31.766
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.8361320363094897,
+          "protein_atom": "CA",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -9.143,
+            "y": -39.882,
+            "z": 31.346
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 448,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 448",
+          "min_distance_A": 3.8952044875718626,
+          "protein_atom": "CA",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -5.108,
+            "y": -48.415,
+            "z": 31.431
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 3.899520611562401,
+          "protein_atom": "N",
+          "ligand_atom": "C9",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 3.9819060762403695,
+          "protein_atom": "CA",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -15.042,
+            "y": -43.613,
+            "z": 20.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 3.9907761149931744,
+          "protein_atom": "CD2",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -6.871,
+            "y": -45.992,
+            "z": 27.59
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 133,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 133",
+          "min_distance_A": 3.994592720165599,
+          "protein_atom": "OH",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -5.953,
+            "y": -42.767,
+            "z": 36.107
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 289,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 289",
+          "min_distance_A": 4.006168368903139,
+          "protein_atom": "CD1",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.383,
+            "y": -36.977,
+            "z": 21.262
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 4.156865886698775,
+          "protein_atom": "C",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.956,
+            "y": -39.647,
+            "z": 32.367
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 4.244336815098442,
+          "protein_atom": "OG",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 4.256438652206796,
+          "protein_atom": "OH",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -21.555,
+            "y": -41.812,
+            "z": 30.201
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 4.492380326731032,
+          "protein_atom": "OD2",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.946,
+            "y": -45.737,
+            "z": 31.549
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 451,
+          "icode": "",
+          "resn": "ILE",
+          "label": "ILE 451",
+          "min_distance_A": 4.590785226951919,
+          "protein_atom": "CD1",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -3.311,
+            "y": -45.835,
+            "z": 34.235
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 4.976941430236044,
+          "protein_atom": "O",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -14.506,
+            "y": -38.44,
+            "z": 22.563
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 5.0549512361644,
+          "protein_atom": "N",
+          "ligand_atom": "C12",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 5.403687167110989,
+          "protein_atom": "OG",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 292,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 292",
+          "min_distance_A": 5.728862452529298,
+          "protein_atom": "C",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.053,
+            "y": -41.23,
+            "z": 16.041
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 342,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 342",
+          "min_distance_A": 5.758133899103078,
+          "protein_atom": "N",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.203,
+            "y": -47.718,
+            "z": 21.411
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 291,
+          "icode": "",
+          "resn": "GLN",
+          "label": "GLN 291",
+          "min_distance_A": 5.765920655021192,
+          "protein_atom": "O",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.104,
+            "y": -38.323,
+            "z": 16.473
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -18.807,
+            "y": -41.872,
+            "z": 24.778
+          },
+          "distance": 0.5918319018099631,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -18.302,
+            "y": -42.166,
+            "z": 23.526
+          },
+          "distance": 2.1680036900337583,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -17.048,
+            "y": -42.759,
+            "z": 23.391
+          },
+          "distance": 3.4412895838624222,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -16.29,
+            "y": -43.057,
+            "z": 24.538
+          },
+          "distance": 1.917324437856047,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -16.778,
+            "y": -42.759,
+            "z": 25.792
+          },
+          "distance": 0.8583996738116819,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -18.054,
+            "y": -42.16,
+            "z": 25.919
+          },
+          "distance": 2.1165256908433694,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -15.806,
+            "y": -43.167,
+            "z": 26.843
+          },
+          "distance": 2.03141846993671,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -14.588,
+            "y": -43.763,
+            "z": 26.163
+          },
+          "distance": 0.3926283229722455,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -14.913,
+            "y": -43.691,
+            "z": 24.669
+          },
+          "distance": 2.7935701172514005,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -13.275,
+            "y": -43.089,
+            "z": 26.563
+          },
+          "distance": 1.935792085943116,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -12.347,
+            "y": -44.025,
+            "z": 27.367
+          },
+          "distance": 1.176845359424937,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -11.502,
+            "y": -43.31,
+            "z": 28.376
+          },
+          "distance": 2.5861457808870694,
+          "reference_atom": "C12",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -10.672,
+            "y": -44.209,
+            "z": 29.253
+          },
+          "distance": 2.2394343035686477,
+          "reference_atom": "C13",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -11.408,
+            "y": -45.327,
+            "z": 29.863
+          },
+          "distance": 0.9637235080664981,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -12.237,
+            "y": -45.996,
+            "z": 28.856
+          },
+          "distance": 1.1065102801149196,
+          "reference_atom": "C15",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -13.157,
+            "y": -45.046,
+            "z": 28.146
+          },
+          "distance": 1.6024256613022678,
+          "reference_atom": "C16",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -10.752,
+            "y": -46.08,
+            "z": 30.928
+          },
+          "distance": 0.6916747790688927,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -9.562,
+            "y": -45.323,
+            "z": 31.502
+          },
+          "distance": 0.409987804696675,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -9.748,
+            "y": -44.12,
+            "z": 32.208
+          },
+          "distance": 0.32892096315072644,
+          "reference_atom": "C19",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -8.651,
+            "y": -43.425,
+            "z": 32.732
+          },
+          "distance": 0.5172446229783355,
+          "reference_atom": "C20",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -7.362,
+            "y": -43.934,
+            "z": 32.556
+          },
+          "distance": 0.7922789912650694,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -7.169,
+            "y": -45.136,
+            "z": 31.847
+          },
+          "distance": 0.7489652862449641,
+          "reference_atom": "C22",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -8.262,
+            "y": -45.83,
+            "z": 31.327
+          },
+          "distance": 0.5083748616916506,
+          "reference_atom": "C23",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -15.987,
+            "y": -43.055,
+            "z": 28.075
+          },
+          "distance": 4.467257100279768,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -20.051,
+            "y": -41.29,
+            "z": 24.878
+          },
+          "distance": 1.7846108819571838,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -20.705,
+            "y": -41.183,
+            "z": 26.078
+          },
+          "distance": 4.501621152429419,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -19.067,
+            "y": -41.888,
+            "z": 22.388
+          },
+          "distance": 3.6842327559479706,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -18.883,
+            "y": -40.661,
+            "z": 21.739
+          },
+          "distance": 5.750369205538024,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "score": -11.244,
+      "rmsd": 1.8145419925857718,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 2.9181408464979883,
+          "protein_atom": "N",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.2301277064537275,
+          "protein_atom": "CD2",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 9,
+          "position": {
+            "x": -11.414,
+            "y": -45.447,
+            "z": 23.922
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 3.304785923475226,
+          "protein_atom": "OH",
+          "ligand_atom": "C12",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.498130643643831,
+          "protein_atom": "CD1",
+          "ligand_atom": "C4",
+          "pairs_within_4A": 16,
+          "position": {
+            "x": -17.801,
+            "y": -45.975,
+            "z": 26.804
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.530868731629653,
+          "protein_atom": "CB",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 6,
+          "position": {
+            "x": -12.137,
+            "y": -45.171,
+            "z": 35.518
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 3.5389862955371822,
+          "protein_atom": "O",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 3.5676520289961022,
+          "protein_atom": "OG",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.574724325035425,
+          "protein_atom": "CH2",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 11,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.642682802550893,
+          "protein_atom": "CA",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 7,
+          "position": {
+            "x": -9.143,
+            "y": -39.882,
+            "z": 31.346
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 3.643406922099152,
+          "protein_atom": "O",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -7.442,
+            "y": -39.397,
+            "z": 33.474
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 133,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 133",
+          "min_distance_A": 3.879559768839756,
+          "protein_atom": "OH",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -5.953,
+            "y": -42.767,
+            "z": 36.107
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 3.9080012794266064,
+          "protein_atom": "C",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -13.657,
+            "y": -42.982,
+            "z": 20.117
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 3.9745129261332117,
+          "protein_atom": "CD2",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -6.871,
+            "y": -45.992,
+            "z": 27.59
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 3.9921925053784646,
+          "protein_atom": "CE1",
+          "ligand_atom": "C16",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -12.852,
+            "y": -49.747,
+            "z": 29.439
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 289,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 289",
+          "min_distance_A": 4.091546773531991,
+          "protein_atom": "CD1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.383,
+            "y": -36.977,
+            "z": 21.262
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 4.312909226960383,
+          "protein_atom": "CE1",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 126,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 126",
+          "min_distance_A": 4.495353267541943,
+          "protein_atom": "CA",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.846,
+            "y": -38.504,
+            "z": 36.17
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 4.652691801527368,
+          "protein_atom": "N",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.78,
+            "y": -40.142,
+            "z": 21.217
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 4.711693326183273,
+          "protein_atom": "OG",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 202,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 202",
+          "min_distance_A": 4.788460399752723,
+          "protein_atom": "OE1",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -4.014,
+            "y": -43.731,
+            "z": 31.319
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 4.857620610957593,
+          "protein_atom": "OH",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -21.555,
+            "y": -41.812,
+            "z": 30.201
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 130,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 130",
+          "min_distance_A": 4.875288401725588,
+          "protein_atom": "CD1",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.338,
+            "y": -42.651,
+            "z": 38.725
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 5.010829172901426,
+          "protein_atom": "N",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 5.317149048127202,
+          "protein_atom": "OD2",
+          "ligand_atom": "C9",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.946,
+            "y": -45.737,
+            "z": 31.549
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 87,
+          "icode": "",
+          "resn": "ASN",
+          "label": "ASN 87",
+          "min_distance_A": 5.8093003881706755,
+          "protein_atom": "N",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -14.209,
+            "y": -44.046,
+            "z": 37.94
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 342,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 342",
+          "min_distance_A": 5.906032847859888,
+          "protein_atom": "CA",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.739,
+            "y": -47.204,
+            "z": 20.158
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 448,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 448",
+          "min_distance_A": 5.9102895022156074,
+          "protein_atom": "CA",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.108,
+            "y": -48.415,
+            "z": 31.431
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -18.338,
+            "y": -42.147,
+            "z": 23.71
+          },
+          "distance": 0.6205876247557621,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -18.893,
+            "y": -41.952,
+            "z": 24.96
+          },
+          "distance": 0.6174665982869006,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -18.155,
+            "y": -42.227,
+            "z": 26.111
+          },
+          "distance": 0.5049168248335539,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -16.839,
+            "y": -42.71,
+            "z": 25.997
+          },
+          "distance": 0.34549384943874306,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -16.279,
+            "y": -42.919,
+            "z": 24.755
+          },
+          "distance": 0.3461878102995517,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -17.034,
+            "y": -42.634,
+            "z": 23.593
+          },
+          "distance": 0.5091375059843862,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -14.885,
+            "y": -43.425,
+            "z": 24.888
+          },
+          "distance": 0.2433289953951226,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -14.563,
+            "y": -43.557,
+            "z": 26.365
+          },
+          "distance": 0.11348127598859784,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -15.834,
+            "y": -43.086,
+            "z": 27.076
+          },
+          "distance": 0.24135658267385113,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -14.089,
+            "y": -44.954,
+            "z": 26.765
+          },
+          "distance": 0.18135600348485983,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -12.642,
+            "y": -44.961,
+            "z": 27.302
+          },
+          "distance": 0.5520697419710674,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -12.164,
+            "y": -43.617,
+            "z": 27.758
+          },
+          "distance": 2.237921133552299,
+          "reference_atom": "C12",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -10.798,
+            "y": -43.615,
+            "z": 28.392
+          },
+          "distance": 2.8767010619805458,
+          "reference_atom": "C13",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -10.599,
+            "y": -44.637,
+            "z": 29.431
+          },
+          "distance": 2.0554079886971306,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -11.09,
+            "y": -45.937,
+            "z": 28.962
+          },
+          "distance": 0.43726079174790133,
+          "reference_atom": "C15",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -12.518,
+            "y": -45.88,
+            "z": 28.505
+          },
+          "distance": 0.8686967249851928,
+          "reference_atom": "C16",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -9.413,
+            "y": -44.534,
+            "z": 30.275
+          },
+          "distance": 2.7745129302275764,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -9.704,
+            "y": -43.779,
+            "z": 31.566
+          },
+          "distance": 1.9291982790786386,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -11.029,
+            "y": -43.445,
+            "z": 31.896
+          },
+          "distance": 1.6523210947028424,
+          "reference_atom": "C19",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -11.3,
+            "y": -42.759,
+            "z": 33.079
+          },
+          "distance": 2.9815958814031123,
+          "reference_atom": "C20",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -10.25,
+            "y": -42.388,
+            "z": 33.943
+          },
+          "distance": 4.013266375410432,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -8.931,
+            "y": -42.719,
+            "z": 33.621
+          },
+          "distance": 3.9942766554158458,
+          "reference_atom": "C22",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -8.66,
+            "y": -43.41,
+            "z": 32.433
+          },
+          "distance": 3.119014107053708,
+          "reference_atom": "C23",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -14.114,
+            "y": -43.674,
+            "z": 23.936
+          },
+          "distance": 0.35322655619304505,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -19.091,
+            "y": -41.862,
+            "z": 22.592
+          },
+          "distance": 0.7763504363365834,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -19.09,
+            "y": -40.618,
+            "z": 22.017
+          },
+          "distance": 0.9516669585522004,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -20.194,
+            "y": -41.451,
+            "z": 25.07
+          },
+          "distance": 0.7734319621013848,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -21.23,
+            "y": -42.339,
+            "z": 25.383
+          },
+          "distance": 2.1655892962424814,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "score": -11.11,
+      "rmsd": 9.715252540648207,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 133,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 133",
+          "min_distance_A": 2.6906231620202745,
+          "protein_atom": "OH",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -5.953,
+            "y": -42.767,
+            "z": 36.107
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 2.9810449510196935,
+          "protein_atom": "O",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -7.115,
+            "y": -49.484,
+            "z": 29.866
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.0143871682317154,
+          "protein_atom": "O",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 17,
+          "position": {
+            "x": -12.64,
+            "y": -42.661,
+            "z": 37.113
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 202,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 202",
+          "min_distance_A": 3.0256288602536854,
+          "protein_atom": "OE1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -4.014,
+            "y": -43.731,
+            "z": 31.319
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 3.066418595038846,
+          "protein_atom": "OH",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 8,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 3.3158149827757324,
+          "protein_atom": "O",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 8,
+          "position": {
+            "x": -7.442,
+            "y": -39.397,
+            "z": 33.474
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 3.3352644572807106,
+          "protein_atom": "OG",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.348008512533983,
+          "protein_atom": "CE2",
+          "ligand_atom": "C12",
+          "pairs_within_4A": 9,
+          "position": {
+            "x": -10.542,
+            "y": -44.773,
+            "z": 24.761
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.3690311663740995,
+          "protein_atom": "CA",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 7,
+          "position": {
+            "x": -9.143,
+            "y": -39.882,
+            "z": 31.346
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 3.4333541908751553,
+          "protein_atom": "CZ",
+          "ligand_atom": "C8",
+          "pairs_within_4A": 13,
+          "position": {
+            "x": -11.918,
+            "y": -49.705,
+            "z": 30.464
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 3.4874272752274016,
+          "protein_atom": "CE1",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.510689533410777,
+          "protein_atom": "CH2",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 11,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.545295756350947,
+          "protein_atom": "CD1",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 16,
+          "position": {
+            "x": -17.801,
+            "y": -45.975,
+            "z": 26.804
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 126,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 126",
+          "min_distance_A": 3.575913030262345,
+          "protein_atom": "CA",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -9.846,
+            "y": -38.504,
+            "z": 36.17
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 448,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 448",
+          "min_distance_A": 3.9064672019613838,
+          "protein_atom": "CA",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -5.108,
+            "y": -48.415,
+            "z": 31.431
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 451,
+          "icode": "",
+          "resn": "ILE",
+          "label": "ILE 451",
+          "min_distance_A": 3.916046092680727,
+          "protein_atom": "CD1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -3.311,
+            "y": -45.835,
+            "z": 34.235
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 4.000793296335119,
+          "protein_atom": "CE2",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.492,
+            "y": -40.739,
+            "z": 30.777
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 4.238491830828512,
+          "protein_atom": "OG",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 4.406099976169402,
+          "protein_atom": "N",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 130,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 130",
+          "min_distance_A": 4.445162539210467,
+          "protein_atom": "CD1",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.338,
+            "y": -42.651,
+            "z": 38.725
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 71,
+          "icode": "",
+          "resn": "GLN",
+          "label": "GLN 71",
+          "min_distance_A": 4.821644947525692,
+          "protein_atom": "OE1",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.699,
+            "y": -37.937,
+            "z": 36.582
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 4.83273649188532,
+          "protein_atom": "OD1",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.077,
+            "y": -45.335,
+            "z": 31.303
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 119,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 119",
+          "min_distance_A": 4.959170394330086,
+          "protein_atom": "C",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -4.248,
+            "y": -38.619,
+            "z": 34.026
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 87,
+          "icode": "",
+          "resn": "ASN",
+          "label": "ASN 87",
+          "min_distance_A": 5.0948614308928954,
+          "protein_atom": "N",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -14.209,
+            "y": -44.046,
+            "z": 37.94
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 5.177132604057969,
+          "protein_atom": "O",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -14.506,
+            "y": -38.44,
+            "z": 22.563
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 127,
+          "icode": "",
+          "resn": "ALA",
+          "label": "ALA 127",
+          "min_distance_A": 5.30120684372908,
+          "protein_atom": "N",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.933,
+            "y": -38.328,
+            "z": 38.395
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 5.4187908245290295,
+          "protein_atom": "CA",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -15.042,
+            "y": -43.613,
+            "z": 20.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 117,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 117",
+          "min_distance_A": 5.491288373414747,
+          "protein_atom": "CZ2",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -1.345,
+            "y": -42.262,
+            "z": 36.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 449,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 449",
+          "min_distance_A": 5.581891883582123,
+          "protein_atom": "CE2",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.821,
+            "y": -52.031,
+            "z": 32.419
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 5.662635870334595,
+          "protein_atom": "O",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 5.662743681290895,
+          "protein_atom": "N",
+          "ligand_atom": "C2",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -8.445,
+            "y": -43.309,
+            "z": 33.009
+          },
+          "distance": 13.423650285969165,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -9.709,
+            "y": -42.799,
+            "z": 33.236
+          },
+          "distance": 12.061218429329598,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -10.826,
+            "y": -43.388,
+            "z": 32.643
+          },
+          "distance": 9.537910725101174,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -10.662,
+            "y": -44.505,
+            "z": 31.805
+          },
+          "distance": 8.436813972110562,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -9.406,
+            "y": -45.016,
+            "z": 31.561
+          },
+          "distance": 9.810201221177882,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -8.279,
+            "y": -44.414,
+            "z": 32.17
+          },
+          "distance": 12.30717396480606,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -9.486,
+            "y": -46.193,
+            "z": 30.653
+          },
+          "distance": 8.415521908948962,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -10.942,
+            "y": -46.418,
+            "z": 30.288
+          },
+          "distance": 6.023816149252895,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -11.697,
+            "y": -45.321,
+            "z": 31.042
+          },
+          "distance": 5.9282008231840475,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -11.196,
+            "y": -46.445,
+            "z": 28.78
+          },
+          "distance": 3.830368259058131,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -12.222,
+            "y": -45.383,
+            "z": 28.331
+          },
+          "distance": 0.988411857476427,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -11.597,
+            "y": -44.103,
+            "z": 27.867
+          },
+          "distance": 2.3853613981952497,
+          "reference_atom": "C12",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -12.568,
+            "y": -43.092,
+            "z": 27.316
+          },
+          "distance": 3.4843314997284653,
+          "reference_atom": "C13",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -13.512,
+            "y": -43.622,
+            "z": 26.32
+          },
+          "distance": 4.9798282098883675,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -14.094,
+            "y": -44.881,
+            "z": 26.795
+          },
+          "distance": 3.856476889597548,
+          "reference_atom": "C15",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -13.049,
+            "y": -45.893,
+            "z": 27.164
+          },
+          "distance": 1.1096057858536965,
+          "reference_atom": "C16",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -14.299,
+            "y": -42.667,
+            "z": 25.545
+          },
+          "distance": 7.771547657963629,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -15.741,
+            "y": -42.602,
+            "z": 26.029
+          },
+          "distance": 8.747867454414248,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -16.034,
+            "y": -42.486,
+            "z": 27.4
+          },
+          "distance": 8.129617518678232,
+          "reference_atom": "C19",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -17.363,
+            "y": -42.43,
+            "z": 27.842
+          },
+          "distance": 9.925372587464917,
+          "reference_atom": "C20",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -18.404,
+            "y": -42.483,
+            "z": 26.911
+          },
+          "distance": 12.192429864469183,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -18.115,
+            "y": -42.603,
+            "z": 25.537
+          },
+          "distance": 12.506385808857807,
+          "reference_atom": "C22",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -16.793,
+            "y": -42.656,
+            "z": 25.097
+          },
+          "distance": 10.825856825212496,
+          "reference_atom": "C23",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -8.513,
+            "y": -46.884,
+            "z": 30.281
+          },
+          "distance": 9.252426330428143,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -7.363,
+            "y": -42.709,
+            "z": 33.612
+          },
+          "distance": 15.918153441903998,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -6.089,
+            "y": -43.188,
+            "z": 33.453
+          },
+          "distance": 17.377239395254936,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -9.87,
+            "y": -41.701,
+            "z": 34.087
+          },
+          "distance": 13.272195598317563,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -11.077,
+            "y": -41.561,
+            "z": 34.782
+          },
+          "distance": 12.237198821625803,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "score": -9.852,
+      "rmsd": 10.299224809594723,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 2.8924814606147446,
+          "protein_atom": "OH",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 6,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 448,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 448",
+          "min_distance_A": 3.095524672813963,
+          "protein_atom": "CA",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -5.108,
+            "y": -48.415,
+            "z": 31.431
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.157751731849735,
+          "protein_atom": "CE2",
+          "ligand_atom": "C8",
+          "pairs_within_4A": 7,
+          "position": {
+            "x": -10.542,
+            "y": -44.773,
+            "z": 24.761
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.2189492074277903,
+          "protein_atom": "N",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 6,
+          "position": {
+            "x": -7.696,
+            "y": -39.975,
+            "z": 31.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.28208896893427,
+          "protein_atom": "CH2",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 9,
+          "position": {
+            "x": -7.364,
+            "y": -47.511,
+            "z": 34.823
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.306553795116602,
+          "protein_atom": "CH2",
+          "ligand_atom": "C15",
+          "pairs_within_4A": 16,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 202,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 202",
+          "min_distance_A": 3.3566495199826862,
+          "protein_atom": "OE2",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -3.809,
+            "y": -45.533,
+            "z": 30.073
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.379154480043787,
+          "protein_atom": "CG",
+          "ligand_atom": "C12",
+          "pairs_within_4A": 15,
+          "position": {
+            "x": -17.145,
+            "y": -46.71,
+            "z": 25.82
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 3.6270024813887325,
+          "protein_atom": "O",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -7.442,
+            "y": -39.397,
+            "z": 33.474
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 3.693119007018323,
+          "protein_atom": "CE1",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 3.7280505629618275,
+          "protein_atom": "N",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 3.84117950634958,
+          "protein_atom": "CD2",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -6.871,
+            "y": -45.992,
+            "z": 27.59
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 133,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 133",
+          "min_distance_A": 3.92772211338837,
+          "protein_atom": "OH",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -5.953,
+            "y": -42.767,
+            "z": 36.107
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 4.0020061219343495,
+          "protein_atom": "OH",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -21.555,
+            "y": -41.812,
+            "z": 30.201
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 4.003701911980962,
+          "protein_atom": "OG",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 4.010763642998675,
+          "protein_atom": "CE2",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -10.584,
+            "y": -49.896,
+            "z": 30.196
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 451,
+          "icode": "",
+          "resn": "ILE",
+          "label": "ILE 451",
+          "min_distance_A": 4.083561680690031,
+          "protein_atom": "CD1",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -3.311,
+            "y": -45.835,
+            "z": 34.235
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 4.1627093340755845,
+          "protein_atom": "CA",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -15.042,
+            "y": -43.613,
+            "z": 20.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 4.375747479002873,
+          "protein_atom": "O",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 4.430453249950843,
+          "protein_atom": "N",
+          "ligand_atom": "C6",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 5.001683116711812,
+          "protein_atom": "O",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -14.506,
+            "y": -38.44,
+            "z": 22.563
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 5.057669522616125,
+          "protein_atom": "OG",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 5.291350205760341,
+          "protein_atom": "OD2",
+          "ligand_atom": "C16",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.946,
+            "y": -45.737,
+            "z": 31.549
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 126,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 126",
+          "min_distance_A": 5.338071374569664,
+          "protein_atom": "CA",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.846,
+            "y": -38.504,
+            "z": 36.17
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 449,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 449",
+          "min_distance_A": 5.413721178634896,
+          "protein_atom": "N",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -4.491,
+            "y": -50.728,
+            "z": 31.977
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 289,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 289",
+          "min_distance_A": 5.4465231111232795,
+          "protein_atom": "CD1",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.383,
+            "y": -36.977,
+            "z": 21.262
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 130,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 130",
+          "min_distance_A": 5.519481678563671,
+          "protein_atom": "CD1",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.338,
+            "y": -42.651,
+            "z": 38.725
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -8.959,
+            "y": -43.837,
+            "z": 31.103
+          },
+          "distance": 11.920668899017373,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -8.872,
+            "y": -45.214,
+            "z": 31.16
+          },
+          "distance": 12.020746399454568,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -9.611,
+            "y": -46.006,
+            "z": 30.282
+          },
+          "distance": 10.012679012132567,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -10.454,
+            "y": -45.397,
+            "z": 29.334
+          },
+          "distance": 7.5472133267849255,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -10.557,
+            "y": -44.024,
+            "z": 29.275
+          },
+          "distance": 7.307548768225908,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -9.8,
+            "y": -43.228,
+            "z": 30.168
+          },
+          "distance": 9.7111254754534,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -11.499,
+            "y": -43.616,
+            "z": 28.197
+          },
+          "distance": 4.732313916045722,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -12.044,
+            "y": -44.869,
+            "z": 27.537
+          },
+          "distance": 3.037526790005315,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -11.357,
+            "y": -46.018,
+            "z": 28.279
+          },
+          "distance": 5.3307165559613106,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -13.571,
+            "y": -44.939,
+            "z": 27.527
+          },
+          "distance": 0.971828688607207,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -14.204,
+            "y": -43.981,
+            "z": 26.496
+          },
+          "distance": 2.059732264154739,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -15.501,
+            "y": -43.398,
+            "z": 27.028
+          },
+          "distance": 3.2082626139391994,
+          "reference_atom": "C12",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -16.058,
+            "y": -42.408,
+            "z": 26.047
+          },
+          "distance": 6.057804470268085,
+          "reference_atom": "C13",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -16.421,
+            "y": -43.028,
+            "z": 24.769
+          },
+          "distance": 7.841438452222909,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -15.27,
+            "y": -43.756,
+            "z": 24.213
+          },
+          "distance": 6.708337126292921,
+          "reference_atom": "C15",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -14.548,
+            "y": -44.64,
+            "z": 25.196
+          },
+          "distance": 3.862715236721444,
+          "reference_atom": "C16",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -17.33,
+            "y": -42.367,
+            "z": 23.836
+          },
+          "distance": 10.730591269822927,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -18.627,
+            "y": -41.948,
+            "z": 24.514
+          },
+          "distance": 11.9672580819501,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -19.61,
+            "y": -41.263,
+            "z": 23.779
+          },
+          "distance": 13.332279062485904,
+          "reference_atom": "C19",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -20.802,
+            "y": -40.883,
+            "z": 24.395
+          },
+          "distance": 14.817010697168305,
+          "reference_atom": "C20",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -21.023,
+            "y": -41.173,
+            "z": 25.757
+          },
+          "distance": 15.234876205601408,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -20.05,
+            "y": -41.854,
+            "z": 26.493
+          },
+          "distance": 14.031257178171883,
+          "reference_atom": "C22",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -18.854,
+            "y": -42.238,
+            "z": 25.873
+          },
+          "distance": 12.256947784827998,
+          "reference_atom": "C23",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -11.769,
+            "y": -42.436,
+            "z": 27.883
+          },
+          "distance": 4.74871909044955,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -8.213,
+            "y": -43.082,
+            "z": 31.981
+          },
+          "distance": 14.265477384230788,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -8.649,
+            "y": -42.81,
+            "z": 33.251
+          },
+          "distance": 15.386426388216336,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -8.018,
+            "y": -45.817,
+            "z": 32.089
+          },
+          "distance": 14.438667390032919,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -6.637,
+            "y": -45.759,
+            "z": 31.867
+          },
+          "distance": 15.452842909963204,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "score": -9.736,
+      "rmsd": 4.569062911895298,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 2.8020121341635886,
+          "protein_atom": "OG",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 12,
+          "position": {
+            "x": -16.588,
+            "y": -39.881,
+            "z": 18.573
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 2.8914330357108393,
+          "protein_atom": "O",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 6,
+          "position": {
+            "x": -14.506,
+            "y": -38.44,
+            "z": 22.563
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.274650515703926,
+          "protein_atom": "CZ3",
+          "ligand_atom": "C8",
+          "pairs_within_4A": 12,
+          "position": {
+            "x": -16.829,
+            "y": -38.865,
+            "z": 25.099
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.302661502485533,
+          "protein_atom": "CD2",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 8,
+          "position": {
+            "x": -11.414,
+            "y": -45.447,
+            "z": 23.922
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 3.3288053412598373,
+          "protein_atom": "OH",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 6,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 3.360125741694795,
+          "protein_atom": "CA",
+          "ligand_atom": "C10",
+          "pairs_within_4A": 7,
+          "position": {
+            "x": -15.042,
+            "y": -43.613,
+            "z": 20.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.4183254672426977,
+          "protein_atom": "CB",
+          "ligand_atom": "C11",
+          "pairs_within_4A": 11,
+          "position": {
+            "x": -17.44,
+            "y": -46.484,
+            "z": 24.352
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 3.4730149726138517,
+          "protein_atom": "CD2",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -6.871,
+            "y": -45.992,
+            "z": 27.59
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 3.5164790629264386,
+          "protein_atom": "N",
+          "ligand_atom": "C10",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 291,
+          "icode": "",
+          "resn": "GLN",
+          "label": "GLN 291",
+          "min_distance_A": 3.546567072536483,
+          "protein_atom": "O",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -19.104,
+            "y": -38.323,
+            "z": 16.473
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 3.5767545344907266,
+          "protein_atom": "CZ",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -10.678,
+            "y": -40.212,
+            "z": 24.739
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 289,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 289",
+          "min_distance_A": 3.5954852245559303,
+          "protein_atom": "CD1",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 5,
+          "position": {
+            "x": -17.383,
+            "y": -36.977,
+            "z": 21.262
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 3.772269873696735,
+          "protein_atom": "N",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 292,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 292",
+          "min_distance_A": 4.05297841099604,
+          "protein_atom": "CA",
+          "ligand_atom": "O25",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -20.495,
+            "y": -40.727,
+            "z": 15.971
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 4.215948529097575,
+          "protein_atom": "C",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -9.629,
+            "y": -38.975,
+            "z": 30.23
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 4.293783180366703,
+          "protein_atom": "OG",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 287,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 287",
+          "min_distance_A": 4.497254384621798,
+          "protein_atom": "CD2",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -25.645,
+            "y": -35.748,
+            "z": 23.15
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 5.162540653592957,
+          "protein_atom": "OD2",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.946,
+            "y": -45.737,
+            "z": 31.549
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 5.272260046697241,
+          "protein_atom": "O",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.702,
+            "y": -50.228,
+            "z": 25.244
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 290,
+          "icode": "",
+          "resn": "PRO",
+          "label": "PRO 290",
+          "min_distance_A": 5.577501680860348,
+          "protein_atom": "N",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -18.966,
+            "y": -33.741,
+            "z": 16.662
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 5.760571065441341,
+          "protein_atom": "C",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.956,
+            "y": -39.647,
+            "z": 32.367
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -20.684,
+            "y": -40.03,
+            "z": 20.727
+          },
+          "distance": 4.550833000671413,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -21.395,
+            "y": -40.632,
+            "z": 21.747
+          },
+          "distance": 4.688100468206714,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -20.729,
+            "y": -41.261,
+            "z": 22.798
+          },
+          "distance": 4.71951544122911,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -19.323,
+            "y": -41.284,
+            "z": 22.817
+          },
+          "distance": 4.53520694125417,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -18.602,
+            "y": -40.697,
+            "z": 21.8
+          },
+          "distance": 4.431009140139522,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -19.287,
+            "y": -40.059,
+            "z": 20.739
+          },
+          "distance": 4.477556141468244,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -17.14,
+            "y": -40.846,
+            "z": 22.04
+          },
+          "distance": 4.372898924054843,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -16.943,
+            "y": -41.619,
+            "z": 23.331
+          },
+          "distance": 4.3531719469830294,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -18.364,
+            "y": -41.895,
+            "z": 23.829
+          },
+          "distance": 4.520604937394992,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -16.071,
+            "y": -42.865,
+            "z": 23.169
+          },
+          "distance": 4.537925847785526,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -15.728,
+            "y": -43.53,
+            "z": 24.519
+          },
+          "distance": 4.530351310880869,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -15.415,
+            "y": -42.482,
+            "z": 25.572
+          },
+          "distance": 4.642944862907592,
+          "reference_atom": "C12",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -15.164,
+            "y": -43.143,
+            "z": 26.895
+          },
+          "distance": 4.643809427614359,
+          "reference_atom": "C13",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -13.986,
+            "y": -44.015,
+            "z": 26.872
+          },
+          "distance": 4.569075398808821,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -14.104,
+            "y": -44.999,
+            "z": 25.785
+          },
+          "distance": 4.448938974632038,
+          "reference_atom": "C15",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -14.53,
+            "y": -44.427,
+            "z": 24.459
+          },
+          "distance": 4.471703366727271,
+          "reference_atom": "C16",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -13.327,
+            "y": -44.433,
+            "z": 28.106
+          },
+          "distance": 4.568510698247296,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -11.888,
+            "y": -43.937,
+            "z": 28.172
+          },
+          "distance": 4.389673108558314,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -11.545,
+            "y": -42.709,
+            "z": 27.58
+          },
+          "distance": 5.218218565755944,
+          "reference_atom": "C19",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -10.23,
+            "y": -42.25,
+            "z": 27.644
+          },
+          "distance": 5.130044444251924,
+          "reference_atom": "C20",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -9.239,
+            "y": -43.016,
+            "z": 28.29
+          },
+          "distance": 4.144092301095623,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -9.575,
+            "y": -44.236,
+            "z": 28.881
+          },
+          "distance": 3.4352282311369047,
+          "reference_atom": "C22",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -10.896,
+            "y": -44.697,
+            "z": 28.819
+          },
+          "distance": 3.619678715024305,
+          "reference_atom": "C23",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -16.238,
+            "y": -40.385,
+            "z": 21.307
+          },
+          "distance": 4.442660576726521,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -21.371,
+            "y": -39.414,
+            "z": 19.704
+          },
+          "distance": 4.591487776309545,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -21.144,
+            "y": -38.106,
+            "z": 19.366
+          },
+          "distance": 4.809828583224145,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -22.793,
+            "y": -40.589,
+            "z": 21.735
+          },
+          "distance": 4.889558364515142,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -23.44,
+            "y": -39.614,
+            "z": 22.504
+          },
+          "distance": 5.682153553011393,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "score": -9.679,
+      "rmsd": 3.975737662910584,
+      "neighbors": [
+        {
+          "chain": "A",
+          "resi": 124,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 124",
+          "min_distance_A": 2.916518986737447,
+          "protein_atom": "OH",
+          "ligand_atom": "C16",
+          "pairs_within_4A": 10,
+          "position": {
+            "x": -13.949,
+            "y": -41.461,
+            "z": 29.515
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 341,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 341",
+          "min_distance_A": 3.2538398854276815,
+          "protein_atom": "CD1",
+          "ligand_atom": "C8",
+          "pairs_within_4A": 15,
+          "position": {
+            "x": -17.801,
+            "y": -45.975,
+            "z": 26.804
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 72,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 72",
+          "min_distance_A": 3.2841872662806546,
+          "protein_atom": "OH",
+          "ligand_atom": "O24",
+          "pairs_within_4A": 3,
+          "position": {
+            "x": -21.555,
+            "y": -41.812,
+            "z": 30.201
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 286,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 286",
+          "min_distance_A": 3.3143616278251837,
+          "protein_atom": "CH2",
+          "ligand_atom": "C10",
+          "pairs_within_4A": 20,
+          "position": {
+            "x": -16.382,
+            "y": -39.137,
+            "z": 26.406
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 338,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 338",
+          "min_distance_A": 3.3378392711453335,
+          "protein_atom": "CE2",
+          "ligand_atom": "C17",
+          "pairs_within_4A": 5,
+          "position": {
+            "x": -10.542,
+            "y": -44.773,
+            "z": 24.761
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 86,
+          "icode": "",
+          "resn": "TRP",
+          "label": "TRP 86",
+          "min_distance_A": 3.5408921192264557,
+          "protein_atom": "CG",
+          "ligand_atom": "C21",
+          "pairs_within_4A": 9,
+          "position": {
+            "x": -11.376,
+            "y": -46.368,
+            "z": 35.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 297,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 297",
+          "min_distance_A": 3.6059622848831903,
+          "protein_atom": "CE1",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 2,
+          "position": {
+            "x": -12.019,
+            "y": -40.074,
+            "z": 25.055
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 293,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 293",
+          "min_distance_A": 3.60741306201549,
+          "protein_atom": "O",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 4,
+          "position": {
+            "x": -17.731,
+            "y": -42.98,
+            "z": 19.522
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 121,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 121",
+          "min_distance_A": 3.8117810797578624,
+          "protein_atom": "CA",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 1,
+          "position": {
+            "x": -9.143,
+            "y": -39.882,
+            "z": 31.346
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 337,
+          "icode": "",
+          "resn": "TYR",
+          "label": "TYR 337",
+          "min_distance_A": 4.034425485741434,
+          "protein_atom": "OH",
+          "ligand_atom": "C22",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.304,
+            "y": -49.478,
+            "z": 31.766
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 292,
+          "icode": "",
+          "resn": "GLU",
+          "label": "GLU 292",
+          "min_distance_A": 4.103872439538052,
+          "protein_atom": "CA",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -20.495,
+            "y": -40.727,
+            "z": 15.971
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 74,
+          "icode": "",
+          "resn": "ASP",
+          "label": "ASP 74",
+          "min_distance_A": 4.136232343570657,
+          "protein_atom": "OD2",
+          "ligand_atom": "C16",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -16.946,
+            "y": -45.737,
+            "z": 31.549
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 289,
+          "icode": "",
+          "resn": "LEU",
+          "label": "LEU 289",
+          "min_distance_A": 4.373973022321926,
+          "protein_atom": "CD1",
+          "ligand_atom": "O27",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -17.383,
+            "y": -36.977,
+            "z": 21.262
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 125,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 125",
+          "min_distance_A": 4.493402385720647,
+          "protein_atom": "OG",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -12.295,
+            "y": -39.369,
+            "z": 32.583
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 287,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 287",
+          "min_distance_A": 4.757855504321251,
+          "protein_atom": "CD2",
+          "ligand_atom": "C26",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -25.645,
+            "y": -35.748,
+            "z": 23.15
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 447,
+          "icode": "",
+          "resn": "HIS",
+          "label": "HIS 447",
+          "min_distance_A": 4.804799475524446,
+          "protein_atom": "CD2",
+          "ligand_atom": "C23",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.871,
+            "y": -45.992,
+            "z": 27.59
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 122,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 122",
+          "min_distance_A": 4.885467121985369,
+          "protein_atom": "N",
+          "ligand_atom": "C19",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -8.926,
+            "y": -39.02,
+            "z": 29.092
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 291,
+          "icode": "",
+          "resn": "GLN",
+          "label": "GLN 291",
+          "min_distance_A": 4.88727388223742,
+          "protein_atom": "O",
+          "ligand_atom": "C28",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -19.104,
+            "y": -38.323,
+            "z": 16.473
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 294,
+          "icode": "",
+          "resn": "VAL",
+          "label": "VAL 294",
+          "min_distance_A": 5.141906747501357,
+          "protein_atom": "CA",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -15.042,
+            "y": -43.613,
+            "z": 20.059
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 295,
+          "icode": "",
+          "resn": "PHE",
+          "label": "PHE 295",
+          "min_distance_A": 5.185677776337439,
+          "protein_atom": "N",
+          "ligand_atom": "C13",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -13.082,
+            "y": -42.905,
+            "z": 21.317
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 120,
+          "icode": "",
+          "resn": "GLY",
+          "label": "GLY 120",
+          "min_distance_A": 5.3127006315056,
+          "protein_atom": "C",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -6.956,
+            "y": -39.647,
+            "z": 32.367
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 296,
+          "icode": "",
+          "resn": "ARG",
+          "label": "ARG 296",
+          "min_distance_A": 5.366230147878493,
+          "protein_atom": "O",
+          "ligand_atom": "C3",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -14.506,
+            "y": -38.44,
+            "z": 22.563
+          }
+        },
+        {
+          "chain": "A",
+          "resi": 203,
+          "icode": "",
+          "resn": "SER",
+          "label": "SER 203",
+          "min_distance_A": 5.869732276688606,
+          "protein_atom": "OG",
+          "ligand_atom": "C20",
+          "pairs_within_4A": 0,
+          "position": {
+            "x": -5.337,
+            "y": -41.735,
+            "z": 29.543
+          }
+        }
+      ],
+      "displacements": [
+        {
+          "start": {
+            "x": -18.53,
+            "y": -41.928,
+            "z": 24.258
+          },
+          "end": {
+            "x": -20.988,
+            "y": -40.318,
+            "z": 23.192
+          },
+          "distance": 3.125735113537292,
+          "reference_atom": "C1",
+          "predicted_atom": "C1"
+        },
+        {
+          "start": {
+            "x": -18.97,
+            "y": -41.862,
+            "z": 25.566
+          },
+          "end": {
+            "x": -20.042,
+            "y": -40.687,
+            "z": 22.255
+          },
+          "distance": 3.673217935271472,
+          "reference_atom": "C2",
+          "predicted_atom": "C2"
+        },
+        {
+          "start": {
+            "x": -18.125,
+            "y": -42.222,
+            "z": 26.615
+          },
+          "end": {
+            "x": -18.942,
+            "y": -41.459,
+            "z": 22.626
+          },
+          "distance": 4.142677757200042,
+          "reference_atom": "C3",
+          "predicted_atom": "C3"
+        },
+        {
+          "start": {
+            "x": -16.817,
+            "y": -42.659,
+            "z": 26.338
+          },
+          "end": {
+            "x": -18.794,
+            "y": -41.861,
+            "z": 23.966
+          },
+          "distance": 3.189312935414147,
+          "reference_atom": "C4",
+          "predicted_atom": "C4"
+        },
+        {
+          "start": {
+            "x": -16.37,
+            "y": -42.74,
+            "z": 25.037
+          },
+          "end": {
+            "x": -19.724,
+            "y": -41.491,
+            "z": 24.912
+          },
+          "distance": 3.5811928180426142,
+          "reference_atom": "C5",
+          "predicted_atom": "C5"
+        },
+        {
+          "start": {
+            "x": -17.234,
+            "y": -42.369,
+            "z": 23.979
+          },
+          "end": {
+            "x": -20.839,
+            "y": -40.71,
+            "z": 24.524
+          },
+          "distance": 4.005662367199709,
+          "reference_atom": "C6",
+          "predicted_atom": "C6"
+        },
+        {
+          "start": {
+            "x": -14.962,
+            "y": -43.221,
+            "z": 24.996
+          },
+          "end": {
+            "x": -19.358,
+            "y": -42.035,
+            "z": 26.248
+          },
+          "distance": 4.722172804970188,
+          "reference_atom": "C7",
+          "predicted_atom": "C7"
+        },
+        {
+          "start": {
+            "x": -14.502,
+            "y": -43.478,
+            "z": 26.419
+          },
+          "end": {
+            "x": -18.058,
+            "y": -42.806,
+            "z": 26.112
+          },
+          "distance": 3.6319373617946664,
+          "reference_atom": "C8",
+          "predicted_atom": "C8"
+        },
+        {
+          "start": {
+            "x": -15.71,
+            "y": -43.107,
+            "z": 27.282
+          },
+          "end": {
+            "x": -17.702,
+            "y": -42.691,
+            "z": 24.628
+          },
+          "distance": 3.3443737829375473,
+          "reference_atom": "C9",
+          "predicted_atom": "C9"
+        },
+        {
+          "start": {
+            "x": -13.97,
+            "y": -44.894,
+            "z": 26.642
+          },
+          "end": {
+            "x": -16.964,
+            "y": -42.332,
+            "z": 27.068
+          },
+          "distance": 3.9635029960881796,
+          "reference_atom": "C10",
+          "predicted_atom": "C10"
+        },
+        {
+          "start": {
+            "x": -12.925,
+            "y": -44.965,
+            "z": 27.776
+          },
+          "end": {
+            "x": -15.675,
+            "y": -43.175,
+            "z": 26.963
+          },
+          "distance": 3.3804687544777012,
+          "reference_atom": "C11",
+          "predicted_atom": "C11"
+        },
+        {
+          "start": {
+            "x": -13.505,
+            "y": -44.756,
+            "z": 29.141
+          },
+          "end": {
+            "x": -15.298,
+            "y": -43.752,
+            "z": 28.316
+          },
+          "distance": 2.2143825324455557,
+          "reference_atom": "C12",
+          "predicted_atom": "C16"
+        },
+        {
+          "start": {
+            "x": -12.529,
+            "y": -44.933,
+            "z": 30.274
+          },
+          "end": {
+            "x": -14.091,
+            "y": -44.634,
+            "z": 28.178
+          },
+          "distance": 2.631057011925055,
+          "reference_atom": "C13",
+          "predicted_atom": "C15"
+        },
+        {
+          "start": {
+            "x": -11.729,
+            "y": -46.166,
+            "z": 30.212
+          },
+          "end": {
+            "x": -12.903,
+            "y": -43.895,
+            "z": 27.74
+          },
+          "distance": 3.5561919239546085,
+          "reference_atom": "N14",
+          "predicted_atom": "N14"
+        },
+        {
+          "start": {
+            "x": -11.189,
+            "y": -46.351,
+            "z": 28.862
+          },
+          "end": {
+            "x": -13.189,
+            "y": -43.166,
+            "z": 26.495
+          },
+          "distance": 4.443749992967652,
+          "reference_atom": "C15",
+          "predicted_atom": "C13"
+        },
+        {
+          "start": {
+            "x": -12.257,
+            "y": -46.328,
+            "z": 27.808
+          },
+          "end": {
+            "x": -14.484,
+            "y": -42.396,
+            "z": 26.498
+          },
+          "distance": 4.704917958902154,
+          "reference_atom": "C16",
+          "predicted_atom": "C12"
+        },
+        {
+          "start": {
+            "x": -10.962,
+            "y": -46.545,
+            "z": 31.395
+          },
+          "end": {
+            "x": -11.561,
+            "y": -44.44,
+            "z": 27.922
+          },
+          "distance": 4.1050645549126275,
+          "reference_atom": "C17",
+          "predicted_atom": "C17"
+        },
+        {
+          "start": {
+            "x": -9.698,
+            "y": -45.708,
+            "z": 31.539
+          },
+          "end": {
+            "x": -11.174,
+            "y": -44.506,
+            "z": 29.393
+          },
+          "distance": 2.868570375640102,
+          "reference_atom": "C18",
+          "predicted_atom": "C18"
+        },
+        {
+          "start": {
+            "x": -9.74,
+            "y": -44.445,
+            "z": 32.158
+          },
+          "end": {
+            "x": -10.979,
+            "y": -43.328,
+            "z": 30.138
+          },
+          "distance": 2.619772890920125,
+          "reference_atom": "C19",
+          "predicted_atom": "C19"
+        },
+        {
+          "start": {
+            "x": -8.576,
+            "y": -43.676,
+            "z": 32.286
+          },
+          "end": {
+            "x": -10.62,
+            "y": -43.393,
+            "z": 31.491
+          },
+          "distance": 2.2113457441114894,
+          "reference_atom": "C20",
+          "predicted_atom": "C20"
+        },
+        {
+          "start": {
+            "x": -7.363,
+            "y": -44.171,
+            "z": 31.8
+          },
+          "end": {
+            "x": -10.46,
+            "y": -44.637,
+            "z": 32.105
+          },
+          "distance": 3.146679201952433,
+          "reference_atom": "C21",
+          "predicted_atom": "C21"
+        },
+        {
+          "start": {
+            "x": -7.317,
+            "y": -45.434,
+            "z": 31.176
+          },
+          "end": {
+            "x": -10.651,
+            "y": -45.82,
+            "z": 31.362
+          },
+          "distance": 3.361420533048491,
+          "reference_atom": "C22",
+          "predicted_atom": "C22"
+        },
+        {
+          "start": {
+            "x": -8.475,
+            "y": -46.2,
+            "z": 31.051
+          },
+          "end": {
+            "x": -11.011,
+            "y": -45.755,
+            "z": 30.017
+          },
+          "distance": 2.774612945980033,
+          "reference_atom": "C23",
+          "predicted_atom": "C23"
+        },
+        {
+          "start": {
+            "x": -14.278,
+            "y": -43.362,
+            "z": 23.959
+          },
+          "end": {
+            "x": -20.029,
+            "y": -41.893,
+            "z": 27.294
+          },
+          "distance": 6.808390925908999,
+          "reference_atom": "O24",
+          "predicted_atom": "O24"
+        },
+        {
+          "start": {
+            "x": -19.387,
+            "y": -41.562,
+            "z": 23.244
+          },
+          "end": {
+            "x": -22.065,
+            "y": -39.559,
+            "z": 22.793
+          },
+          "distance": 3.3744768483425704,
+          "reference_atom": "O25",
+          "predicted_atom": "O25"
+        },
+        {
+          "start": {
+            "x": -18.995,
+            "y": -41.561,
+            "z": 21.931
+          },
+          "end": {
+            "x": -23.353,
+            "y": -39.917,
+            "z": 23.092
+          },
+          "distance": 4.800293845172397,
+          "reference_atom": "C26",
+          "predicted_atom": "C26"
+        },
+        {
+          "start": {
+            "x": -20.264,
+            "y": -41.407,
+            "z": 25.839
+          },
+          "end": {
+            "x": -20.203,
+            "y": -40.303,
+            "z": 20.92
+          },
+          "distance": 5.041735613853623,
+          "reference_atom": "O27",
+          "predicted_atom": "O27"
+        },
+        {
+          "start": {
+            "x": -20.658,
+            "y": -41.266,
+            "z": 27.175
+          },
+          "end": {
+            "x": -20.823,
+            "y": -41.194,
+            "z": 20.035
+          },
+          "distance": 7.142269177229322,
+          "reference_atom": "C28",
+          "predicted_atom": "C28"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "start": {
+        "x": -13.082,
+        "y": -42.905,
+        "z": 21.317
+      },
+      "end": {
+        "x": -14.143,
+        "y": -43.377,
+        "z": 23.888
+      },
+      "distance": 2.821089505846989
+    }
+  ]
+}

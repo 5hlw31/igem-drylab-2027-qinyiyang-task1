@@ -1,0 +1,34 @@
+{
+  "independent_name_mapped_rmsd_A": 0.3525007092191448,
+  "input_hashes_match": true,
+  "openbabel_rmsd_crosscheck": true,
+  "protein_heavy_atoms": 4130,
+  "ligand_heavy_atoms": 28,
+  "figures_px": {
+    "01_overview.png": [
+      2600,
+      1850
+    ],
+    "02_overlay.png": [
+      2600,
+      1850
+    ],
+    "03_pocket.png": [
+      2600,
+      1850
+    ]
+  },
+  "preview_has_embedded_data": true,
+  "supplementary_figure_px": [
+    4200,
+    1950
+  ],
+  "rotation_frames": 48,
+  "repeats": {
+    "n": 5,
+    "successes": 5,
+    "rmsd_mean_A": 0.36545407387606876,
+    "rmsd_sample_sd_A": 0.015372977286769013
+  },
+  "embedded_candidates": 8
+}

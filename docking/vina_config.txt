@@ -1,0 +1,14 @@
+receptor = docking/receptor.pdbqt
+ligand = docking/ligand.pdbqt
+out = docking/poses.pdbqt
+center_x = -14.108464
+center_y = -43.832714
+center_z = 27.669929
+size_x = 24
+size_y = 24
+size_z = 24
+exhaustiveness = 32
+num_modes = 9
+energy_range = 3
+seed = 2027
+cpu = 2
